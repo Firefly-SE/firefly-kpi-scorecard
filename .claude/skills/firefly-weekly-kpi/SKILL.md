@@ -64,7 +64,7 @@ exception and are described under the table.
 | 1 | `inventory-api___get-iac-coverage` | none | `iacCoverage.{codified,unmanaged,ghost,drifted}` |
 | 2 | `iacStacks-api___search-iac-stacks` | `pageSize: 1` | `totalObjects` → `stacks_total` |
 | 3 | `iacStacks-api___search-iac-stacks` | `pageSize: 1`, `screenFilters: {stateType:["terraform"]}` | `totalObjects` → `stacks_terraform` |
-| 4 | `governance-api___get_frameworks_score` | `frameworks: ["SOC2","ISO27001","HIPAA","PCI-DSS","NIST","CIS","GDPR","AWS Well-Architected","FireflyBestPractices"]` | `<name>.score` per framework |
+| 4 | `governance-api___get_frameworks_score` | `frameworks: ["SOC 2","ISO27001","HIPAA","PCI DSS","NIST","CIS","GDPR","AWS Well-Architected","FireflyBestPractices"]` | `<name>.score` per framework; store `SOC 2` under `SOC2` and `PCI DSS` under `PCI-DSS` |
 | 5 | `governance-api___get_insights` | `page:1, page_size:1, fields:"id"` | `total` → `policies_total` |
 | 6 | `governance-api___get_insights` | `page:1, page_size:1, onlyEnabled:true, fields:"id"` | `total` → `policies_enabled` |
 | 7 | `governance-api___get_insights` | `page:1, page_size:1, onlySubscribed:true, fields:"id"` | `total` → `policies_custom` |
